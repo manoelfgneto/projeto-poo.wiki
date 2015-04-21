@@ -10,6 +10,12 @@ _**REQUISITOS FUNCIONAIS**_
 
 •	Cadastro de Alunos;
 
+•	Atualizar Livro;
+
+•	Atualizar Aluno;
+
+•	Atualizar Funcionário;
+
 •	Acesso à listagem de livro (Disponibilidade de livros);
 
 •	Acesso a listagem de Alunos e Funcionários;

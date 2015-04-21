@@ -1,0 +1,17 @@
+REQUISITOS FUNCIONAIS
+
+•	Login;
+
+•	Cadastro de Livros;
+
+•	Empréstimo de Livros;
+
+•	Cadastro de Funcionários;
+
+•	Cadastro de Alunos;
+
+•	Acesso à listagem de livro (Disponibilidade de livros);
+
+•	Acesso a listagem de Alunos e Funcionários;
+
+•	Exclusão de Funcionários, Alunos e Livros.
